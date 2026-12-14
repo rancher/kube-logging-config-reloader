@@ -1,4 +1,4 @@
-FROM registry.rancher.com/rancher/appco-go:1.27.4 AS builder
+FROM registry.rancher.com/rancher/appco-go:1.27.5 AS builder
 
 WORKDIR /workspace
 
